@@ -381,6 +381,174 @@ export const products: Product[] = [
       'https://www.salussaunas.com/products/vortex-cold-plunge-tub',
     featured: false,
   },
+  // Paste these three objects inside the existing products array.
+{
+  "id": "altas-3136c",
+  "collection": "MOVE",
+  "category": "STRENGTH SYSTEMS",
+  "name": "AL-3136C Flagship Strength System",
+  "manufacturer": "Altas Strength",
+  "price": "From $5,399",
+  "description": "A limited-edition integrated strength system with height-adjustable swing arms and selectable cable ratios, designed for private gyms and professional training spaces. Available for preorder.",
+  "images": [
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/01.jpg?v=1792699320",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/04_f07dd6a6-8da3-4aec-b925-254365998a26.jpg?v=1792702021",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/02.jpg?v=1792699320",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/06.jpg?v=1792699320",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/11_87e6bda8-e5c1-4e80-9e29-d85425f2158f.jpg?v=1792699320",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/04_7fc11f06-49ec-454a-82a5-18c8ceffba5d.jpg?v=1793991484",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/03_10d692a6-e9b3-4eb7-ad9a-078da99e949a.jpg?v=1793991485",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/02_2666db14-b5b1-4243-b8bc-c57721dc268b.jpg?v=1793991484",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/09_20d0d238-0cd3-41ed-89bb-1e082fe9fc03.jpg?v=1793991484",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/10_4b20a5c8-7300-4e04-8f13-02788c8c4da7.jpg?v=1793991484",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/08_656fba68-bb26-4f85-a181-f2894ff2c3a4.jpg?v=1793991484",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/06_3414fb78-9456-44ca-afb2-43138ba7d9d2.jpg?v=1793991484",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/07.jpg?v=1793991484",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/05_1697e008-2c4f-4b53-9a82-dda8e4e6cec6.jpg?v=1793991484",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/01_3083abc2-8e82-4300-8e28-09a09e0b91d0.jpg?v=1793991484",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/3136.webp?v=1792699743",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/13_b9f890ef-b022-44ce-95c3-26302b4e61c0.jpg?v=1792700448",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/03_1b29a7db-339e-40b0-8c58-807b1e5dfc9f.jpg?v=1792699542",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/05_763d0d51-3143-40bc-a7de-00bb7eb26428.jpg?v=1792699542",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/04_5cb7e6ed-d1e4-4c39-9990-7b19454a4857.jpg?v=1792699542",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/08_9398eda3-785e-4319-8394-9a3ae4a1f47d.jpg?v=1792699541",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/09.jpg?v=1792699542",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/10_5375e2da-e8d4-4868-8051-0bab7ebf9e89.jpg?v=1792699541",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/12_b26b575b-0e9e-46b8-a113-b893b0d8df28.jpg?v=1792699542",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/11_993431ac-23d6-411d-966c-dd59a4b1472d.jpg?v=1792699542"
+  ],
+  "specifications": [
+    {
+      "label": "Availability",
+      "value": "Preorder — anticipated shipping December 15, 2026"
+    },
+    {
+      "label": "Cable ratio",
+      "value": "Switchable 1:1 and 2:1"
+    },
+    {
+      "label": "Swing arms",
+      "value": "Height adjustable"
+    },
+    {
+      "label": "Production",
+      "value": "Limited to 100 units worldwide"
+    },
+    {
+      "label": "Warranty",
+      "value": "Advertised VIP lifetime warranty; terms apply"
+    }
+  ],
+  "reviews": {
+    "rating": null,
+    "count": null,
+    "source": "Not verified"
+  },
+  "manufacturerUrl": "https://altasstrength.com/products/altas-strength-light-commercial-smith-machine-al-3136c",
+  "affiliateProductUrl": "https://www.awin1.com/cread.php?awinmid=130493&awinaffid=3167888&ued=https%3A%2F%2Faltasstrength.com%2Fproducts%2Faltas-strength-light-commercial-smith-machine-al-3136c&platform=pl",
+  "featured": false
+},
+{
+  "id": "altas-3136",
+  "collection": "MOVE",
+  "category": "STRENGTH SYSTEMS",
+  "name": "AL-3136 All-in-One Strength System",
+  "manufacturer": "Altas Strength",
+  "price": "$4,499",
+  "description": "An integrated strength system combining eight training stations with selectable cable ratios for versatile full-body training.",
+  "images": [
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/AL3136_Tr_02.png?v=1781291878",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/3136.png?v=1772575724",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/3136_9.jpg?v=1772575724",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/AL3136_Tr_01.png?v=1781291878",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/AL3136_Tr_06.png?v=1781291879",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/AL3136_Tr_04.png?v=1781291878",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/AL3136_Tr_03.png?v=1781291878",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/AL3136_Tr_07.png?v=1781291878",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/3136_4_fe7943c0-2fc1-492c-aa79-e4a36eaadd34.jpg?v=1772575724",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/3136_11.jpg?v=1772575724",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/3136_10_4e33b13d-721a-46c1-b9d4-7bcff137b044.jpg?v=1772575724",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/3136_4.jpg?v=1772575724",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/3136_1.jpg?v=1754081937",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/3136_12_706235f0-0120-4b63-9d4f-108175ade8ab.jpg?v=1772575724",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/AL3136_Tr_05.png?v=1781291878"
+  ],
+  "specifications": [
+    {
+      "label": "Cable ratio",
+      "value": "Switchable 1:1 and 2:1"
+    },
+    {
+      "label": "Training stations",
+      "value": "Squat rack, Smith machine, cable trainer, chin-up, suspension, core, lat pulldown and low row"
+    }
+  ],
+  "reviews": {
+    "rating": null,
+    "count": null,
+    "source": "Not verified"
+  },
+  "manufacturerUrl": "https://altasstrength.com/products/altas-strength-light-commercial-smith-machine-al-3136",
+  "affiliateProductUrl": "https://www.awin1.com/cread.php?awinmid=130493&awinaffid=3167888&ued=https%3A%2F%2Faltasstrength.com%2Fproducts%2Faltas-strength-light-commercial-smith-machine-al-3136&platform=pl",
+  "featured": false
+},
+{
+  "id": "altas-3107",
+  "collection": "MOVE",
+  "category": "STRENGTH SYSTEMS",
+  "name": "AL-3107 Folding Strength System",
+  "manufacturer": "Altas Strength",
+  "price": "$3,419",
+  "description": "A folding nine-in-one strength system designed for space-conscious home gyms, with integrated cable resistance and a counterbalanced Smith machine.",
+  "images": [
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/4_01c8493d-b8c1-4959-a0b3-d6c9f280f122.jpg?v=1770411771",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/7_277b0d6e-c967-4885-9fbb-5238e323828d.jpg?v=1770411771",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/5_8eea40e2-0753-4901-952e-d304f4dbd7bc.jpg?v=1770411771",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/3107_open_3154a313-f4d6-461e-8faf-fed56a593eea.jpg?v=1770411771",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/3107_close_738ced59-d8d6-49b9-8941-830e99f235cc.jpg?v=1764902831",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/6_3287100f-e7a7-4d36-a55f-c0a42bff5d21.jpg?v=1770411771",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/3_65f0ad61-df20-4ece-9fc2-a2d6c0662b0f.jpg?v=1764902834",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/1_9dc5cd3f-e11e-41f6-aabc-a4e350f9e191.jpg?v=1764100256",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/2_fd622e1a-8fde-4fac-a348-abee45c14d8b.jpg?v=1764100256",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/1_0286d08e-ad92-4a7c-a154-648258715529.jpg?v=1764100256",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/3107_09.png?v=1764100256",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/3107_10.png?v=1764100256",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/3107_11.png?v=1764100256",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/3107_12.png?v=1764100256",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/3107_14.png?v=1764100256",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/3107_15.png?v=1764100256",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/3107_16.png?v=1764100256",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/8_0fb59ac1-4ef0-4e16-b985-a249ab6fdd8e.jpg?v=1764100256",
+    "https://cdn.shopify.com/s/files/1/0833/1594/9872/files/rn-image_picker_lib_temp_78c5b3aa-1e47-4ea0-b725-cfd718d72645.jpg?v=1767971856"
+  ],
+  "specifications": [
+    {
+      "label": "Design",
+      "value": "Folding"
+    },
+    {
+      "label": "Weight stacks",
+      "value": "180 kg total, as described by manufacturer"
+    },
+    {
+      "label": "Training stations",
+      "value": "Nine integrated stations"
+    },
+    {
+      "label": "Weight plates",
+      "value": "Not included"
+    }
+  ],
+  "reviews": {
+    "rating": null,
+    "count": null,
+    "source": "Not verified"
+  },
+  "manufacturerUrl": "https://altasstrength.com/products/3107",
+  "affiliateProductUrl": "https://www.awin1.com/cread.php?awinmid=130493&awinaffid=3167888&ued=https%3A%2F%2Faltasstrength.com%2Fproducts%2F3107&platform=pl",
+  "featured": false
+},
+
 
 ]
 

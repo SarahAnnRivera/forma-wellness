@@ -1,12 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
   <url>
     <loc>https://formaprivatewellness.com/</loc>
   </url>
+
+  <url>
+    <loc>https://formaprivatewellness.com/move</loc>
+  </url>
+
   <url>
     <loc>https://formaprivatewellness.com/restore</loc>
   </url>
+
   <url>
     <loc>https://formaprivatewellness.com/refresh</loc>
   </url>
+
 </urlset>
