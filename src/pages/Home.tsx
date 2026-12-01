@@ -88,10 +88,6 @@ className="collection-portal"
 
                 <span className="portal-title">{collection.name}</span>
 
-                <span className="portal-description">
-                  {collection.description}
-                </span>
-
                 <span className="portal-action">
                   EXPLORE <span aria-hidden="true">↗</span>
                 </span>

@@ -167,13 +167,27 @@ button {
 }
 
 /* =========================================
-   COLLECTIONS
+   COLLECTIONS — PANORAMIC SHOWROOM
    ========================================= */
 
 .collections-section {
-  padding: 8px 5% 25px;
+  padding: 16px 5% 30px;
   text-align: center;
   flex: 1;
+
+  background-image:
+    linear-gradient(
+      to bottom,
+      var(--brand) 0%,
+      rgba(8, 26, 58, 0.15) 25%,
+      rgba(8, 26, 58, 0.15) 75%,
+      var(--brand) 100%
+    ),
+    url('/images/forma-wellness.png');
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 .collection-grid {
@@ -181,7 +195,7 @@ button {
   grid-template-columns: repeat(3, minmax(0, 250px));
   justify-content: center;
   gap: clamp(35px, 5vw, 85px);
-  margin: 22px auto 0;
+  margin: 65px auto 0;
   max-width: 1100px;
 }
 
@@ -189,52 +203,31 @@ button {
   appearance: none;
   position: relative;
   width: 100%;
-  aspect-ratio: 1 / 1;
-  min-height: 0;
-  border: none;
-  background: transparent;
-  color: inherit;
-  padding: 25px;
+  aspect-ratio: 1.4 / 1;
+
+  border: 1px solid rgba(225, 229, 234, 0.55);
+  background: rgba(8, 26, 58, 0.65);
+  backdrop-filter: blur(5px);
+
+  color: var(--platinum);
+  padding: 20px;
+
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: flex-start;
-  gap: 0;
-  isolation: isolate;
-  transition: background 0.25s ease,
-    border-color 0.25s ease;
-}
+  justify-content: center;
 
-/* =========================================
-   ART DECO ARCHITECTURAL FRAMES
-   ========================================= */
-
-.collection-portal::before,
-.collection-portal::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  border: none;
-  clip-path: none;
-  background: none;
-}
-
-.collection-portal::before {
-  inset: 0;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 190' preserveAspectRatio='none'%3E%3Cpath d='M40 1 H360 Q360 24 399 24 V166 Q360 166 360 189 H40 Q40 166 1 166 V24 Q40 24 40 1 Z' fill='none' stroke='%23E1E5EA' stroke-opacity='.48' stroke-width='.8'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
-}
-
-.collection-portal::after {
-  inset: 5px;
-  opacity: 0.35;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 190' preserveAspectRatio='none'%3E%3Cpath d='M40 1 H360 Q360 24 399 24 V166 Q360 166 360 189 H40 Q40 166 1 166 V24 Q40 24 40 1 Z' fill='none' stroke='%23E1E5EA' stroke-width='.7'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  transition:
+    background 0.35s ease,
+    border-color 0.35s ease,
+    transform 0.35s ease;
 }
 
 .collection-portal:hover,
-.collection-portal:focus-visible,
-.portal-active {
-  background: rgba(225, 229, 234, 0.035);
+.collection-portal:focus-visible {
+  background: rgba(8, 26, 58, 0.85);
+  border-color: var(--platinum);
+  transform: translateY(-4px);
 }
 
 /* =========================================
@@ -243,46 +236,33 @@ button {
 
 .portal-number {
   position: absolute;
-  top: 32px;
-  left: 42px;
-  align-self: flex-start;
+  top: 16px;
+  left: 20px;
   font-size: 9px;
-  opacity: 0.4;
+  opacity: 0.65;
 }
 
 .portal-symbol {
   font-size: 27px;
   font-weight: 300;
   line-height: 1;
-  margin-top: 35px;
-  margin-bottom: 12px;
-  opacity: 0.75;
+  margin-top: 12px;
+  margin-bottom: 14px;
+  opacity: 0.85;
 }
 
 .portal-title {
   font-size: 21px;
   letter-spacing: 0.22em;
   font-weight: 400;
-  margin-bottom: 12px;
-}
-
-.portal-description {
-  font-size: 10px;
-  opacity: 0.65;
 }
 
 .portal-action {
   margin-top: auto;
-  margin-bottom: 14px;
+  margin-bottom: 4px;
   font-size: 10px;
   letter-spacing: 0.2em;
   opacity: 0.85;
-}
-
-.collection-feedback {
-  font-size: 12px;
-  line-height: 1.8;
-  margin-top: 28px;
 }
 
 /* =========================================
@@ -456,8 +436,19 @@ button {
 @media (max-width: 600px) {
   .collection-grid {
     grid-template-columns: minmax(0, 280px);
-    gap: 24px;
+    gap: 18px;
+    margin-top: 30px;
   }
+
+  .collection-portal {
+    aspect-ratio: 1.8 / 1;
+  }
+
+  .collections-section {
+    background-position: center;
+    padding-bottom: 35px;
+  }
+
 }
 
 /* =========================================

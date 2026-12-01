@@ -549,7 +549,132 @@ export const products: Product[] = [
   "featured": false
 },
 
-
+// REFRESH — PLUNGE CHILL
+// Draft: verify image permissions, prices and affiliate links before publishing.
+{
+  "id": "plunge-chill-1hp",
+  "collection": "REFRESH",
+  "category": "CHILLERS",
+  "name": "1 HP Cold Plunge Chiller",
+  "manufacturer": "Plunge Chill",
+  "price": "$999",
+  "description": "A standalone cooling system designed for consistent, ice-free cold immersion in residential wellness spaces.",
+  "images": [
+    "https://cdn.shopify.com/s/files/1/0669/5380/5877/files/01-1hp-cold-plunge-chiller.webp?v=1794467499",
+    "https://cdn.shopify.com/s/files/1/0669/5380/5877/files/02-1hp-cold-plunge-chiller.webp?v=1794467498",
+    "https://cdn.shopify.com/s/files/1/0669/5380/5877/files/06-1hp-cold-plunge-chiller.webp?v=1794467498",
+    "https://cdn.shopify.com/s/files/1/0669/5380/5877/files/03-1hp-cold-plunge-chiller.webp?v=1794468905",
+    "https://cdn.shopify.com/s/files/1/0669/5380/5877/files/09-1hp-cold-plunge-chiller.webp?v=1794467499",
+    "https://cdn.shopify.com/s/files/1/0669/5380/5877/files/04-1hp-cold-plunge-chiller.webp?v=1794467500",
+    "https://cdn.shopify.com/s/files/1/0669/5380/5877/files/08-1hp-cold-plunge-chiller.webp?v=1794467499",
+    "https://cdn.shopify.com/s/files/1/0669/5380/5877/files/PC_Product_Page_1HP_Cold_Plunge_Chiller_Hero_1_66acf4d5-ebba-42e6-8a2a-c3e9c55c6e94.jpg?v=1794469081"
+  ],
+  "specifications": [
+    {
+      "label": "Chiller",
+      "value": "1 HP"
+    },
+    {
+      "label": "Minimum Temperature",
+      "value": "36°F"
+    },
+    {
+      "label": "Placement",
+      "value": "Indoor or outdoor"
+    }
+  ],
+  "reviews": {
+    "rating": null,
+    "count": null,
+    "source": "Not verified"
+  },
+  "manufacturerUrl": "https://plungechill.com/products/1hp-cold-plunge-chiller",
+  "affiliateProductUrl": "https://www.awin1.com/cread.php?awinmid=122418&awinaffid=3167888&ued=https%3A%2F%2Fplungechill.com%2Fproducts%2F1hp-cold-plunge-chiller&platform=pl",
+  "featured": false
+},
+{
+  "id": "plunge-chill-classic",
+  "collection": "REFRESH",
+  "category": "CHILLERS",
+  "name": "Classic Chiller",
+  "manufacturer": "Plunge Chill",
+  "price": "$459",
+  "description": "A standalone water cooling system designed to pair with compatible cold immersion tubs, offering ice-free temperature control.",
+  "images": [
+    "https://cdn.shopify.com/s/files/1/0669/5380/5877/files/01-cold-plunge-chiller.webp?v=1794463036",
+    "https://cdn.shopify.com/s/files/1/0669/5380/5877/files/03-cold-plunge-chiller.webp?v=1794463036",
+    "https://cdn.shopify.com/s/files/1/0669/5380/5877/files/08-cold-plunge-chiller-tub-xxl.webp?v=1794463863",
+    "https://cdn.shopify.com/s/files/1/0669/5380/5877/files/PC-Product_13hp_cold_plunge_chiller_hero_Image4_3.webp?v=1796022027",
+    "https://cdn.shopify.com/s/files/1/0669/5380/5877/files/04-cold-plunge-chiller-tub-max.webp?v=1794463438",
+    "https://cdn.shopify.com/s/files/1/0669/5380/5877/files/06-cold-plunge-chiller.webp?v=1794463036",
+    "https://cdn.shopify.com/s/files/1/0669/5380/5877/files/07-cold-plunge-chiller-tub-max.webp?v=1794463438",
+    "https://cdn.shopify.com/s/files/1/0669/5380/5877/files/08-cold-plunge-chiller.webp?v=1794463036"
+  ],
+  "specifications": [
+    {
+      "label": "System Type",
+      "value": "Standalone water chiller"
+    },
+    {
+      "label": "Compatibility",
+      "value": "Compatible cold plunge tubs"
+    }
+  ],
+  "reviews": {
+    "rating": null,
+    "count": null,
+    "source": "Not verified"
+  },
+  "manufacturerUrl": "https://plungechill.com/products/cold-plunge-chiller",
+  "affiliateProductUrl": "https://www.awin1.com/cread.php?awinmid=122418&awinaffid=3167888&ued=https%3A%2F%2Fplungechill.com%2Fproducts%2Fcold-plunge-chiller&platform=pl",
+  "featured": false
+},
+{
+  "id": "plunge-chill-pro-1hp",
+  "collection": "REFRESH",
+  "category": "COLD IMMERSION",
+  "name": "Pro + 1 HP Chiller",
+  "manufacturer": "Plunge Chill",
+  "price": "$1,399",
+  "description": "A complete cold immersion system pairing a portable Pro tub with a powerful standalone chiller for indoor or outdoor wellness spaces.",
+  "images": [
+    "https://cdn.shopify.com/s/files/1/0669/5380/5877/files/01-1hp-cold-plunge-chiller-tub-pro.webp?v=1794467499",
+    "https://cdn.shopify.com/s/files/1/0669/5380/5877/files/08-1hp-cold-plunge-chiller-tub-pro.webp?v=1794467499",
+    "https://cdn.shopify.com/s/files/1/0669/5380/5877/files/02-1hp-cold-plunge-chiller-tub-pro.webp?v=1794467499",
+    "https://cdn.shopify.com/s/files/1/0669/5380/5877/files/03-1hp-cold-plunge-chiller-tub-pro.webp?v=1794472895",
+    "https://cdn.shopify.com/s/files/1/0669/5380/5877/files/07-1hp-cold-plunge-chiller-tub-pro.webp?v=1794467499",
+    "https://cdn.shopify.com/s/files/1/0669/5380/5877/files/03-plunge-chill-pro.webp?v=1794467498",
+    "https://cdn.shopify.com/s/files/1/0669/5380/5877/files/02-plunge-chill-pro.webp?v=1794467498",
+    "https://cdn.shopify.com/s/files/1/0669/5380/5877/files/PVC_Tub_Add4.jpg?v=1794472835",
+    "https://cdn.shopify.com/s/files/1/0669/5380/5877/files/PVC_Tub_Add1.jpg?v=1794472959"
+  ],
+  "specifications": [
+    {
+      "label": "System Type",
+      "value": "Tub and chiller bundle"
+    },
+    {
+      "label": "Chiller",
+      "value": "1 HP"
+    },
+    {
+      "label": "Minimum Temperature",
+      "value": "36°F"
+    },
+    {
+      "label": "Placement",
+      "value": "Indoor or outdoor"
+    }
+  ],
+  "reviews": {
+    "rating": null,
+    "count": null,
+    "source": "Not verified"
+  },
+  "manufacturerUrl": "https://plungechill.com/products/1hp-cold-plunge-chiller-tub-pro",
+  "affiliateProductUrl": "https://www.awin1.com/cread.php?awinmid=122418&awinaffid=3167888&ued=https%3A%2F%2Fplungechill.com%2Fproducts%2F1hp-cold-plunge-chiller-tub-pro&platform=pl",
+  "featured": false
+},
 ]
 
 // ==========================================
