@@ -675,6 +675,184 @@ export const products: Product[] = [
   "affiliateProductUrl": "https://www.awin1.com/cread.php?awinmid=122418&awinaffid=3167888&ued=https%3A%2F%2Fplungechill.com%2Fproducts%2F1hp-cold-plunge-chiller-tub-pro&platform=pl",
   "featured": false
 },
+
+// SWEAT KINGDOM — RESTORE
+{
+  "id": "sweat-kingdom-ridge",
+  "collection": "RESTORE",
+  "category": "SAUNAS",
+  "name": "The Ridge (2-Person)",
+  "manufacturer": "Sweat Kingdom",
+  "price": "From $8,095",
+  "description": "A compact outdoor traditional sauna crafted from red cedar, with a full-length window and pitched steel roof. Designed for two people and year-round outdoor use.",
+  "images": [
+    "https://cdn.shopify.com/s/files/1/0639/1614/6852/files/Modern_Black_Cedar_Outdoor_Sauna_Cabin.png?v=1792620682",
+    "https://cdn.shopify.com/s/files/1/0639/1614/6852/files/ChatGPT_Image_Jul_28_2026_at_12_57_41_PM.png?v=1785265091",
+    "https://cdn.shopify.com/s/files/1/0639/1614/6852/files/ChatGPT_Image_Jul_28_2026_at_12_50_59_PM.png?v=1785264700",
+    "https://cdn.shopify.com/s/files/1/0639/1614/6852/files/ChatGPT_Image_Jul_28_2026_at_12_50_07_PM.png?v=1785264699",
+    "https://cdn.shopify.com/s/files/1/0639/1614/6852/files/ChatGPT_Image_Jul_28_2026_at_01_00_52_PM.png?v=1785265278",
+    "https://cdn.shopify.com/s/files/1/0639/1614/6852/files/ChatGPT_Image_Jul_28_2026_at_01_02_15_PM.png?v=1785265354",
+    "https://cdn.shopify.com/s/files/1/0639/1614/6852/files/ChatGPT_Image_Jul_27_2026_at_04_08_58_PM.png?v=1785190182",
+    "https://cdn.shopify.com/s/files/1/0639/1614/6852/files/ChatGPT_Image_Jul_27_2026_at_04_55_35_PM.png?v=1785192967"
+  ],
+  "specifications": [
+    {
+      "label": "Capacity",
+      "value": "2 people"
+    },
+    {
+      "label": "Construction",
+      "value": "Natural red cedar"
+    },
+    {
+      "label": "Roof",
+      "value": "Pitched steel"
+    },
+    {
+      "label": "Heater options",
+      "value": "Harvia KIP 6 kW or Homecraft Revive Slim 6 kW WiFi"
+    },
+    {
+      "label": "Maximum temperature",
+      "value": "200°F"
+    },
+    {
+      "label": "Exterior",
+      "value": "Natural red cedar or black stain applied on site"
+    },
+    {
+      "label": "Estimated lead time",
+      "value": "6 weeks; seasonal delays possible"
+    }
+  ],
+  "reviews": {
+    "rating": null,
+    "count": null,
+    "source": "Not verified"
+  },
+  "manufacturerUrl": "https://sweatkingdom.com/products/the-ridge",
+  "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=125462&awinaffid=3167888&ued=https%3A%2F%2Fsweatkingdom.com%2Fproducts%2Fthe-ridge&platform=pl",
+  "affiliateProductUrl": "https://www.awin1.com/cread.php?awinmid=125462&awinaffid=3167888&ued=https%3A%2F%2Fsweatkingdom.com%2Fproducts%2Fthe-ridge&platform=pl"
+},
+{
+  "id": "sweat-kingdom-outpost",
+  "collection": "RESTORE",
+  "category": "SAUNAS",
+  "name": "The Outpost (4–6 Person)",
+  "manufacturer": "Sweat Kingdom",
+  "price": "$25,695",
+  "description": "A fully assembled outdoor sauna with insulated construction, customizable interior wood and window placement, and a WiFi-controlled traditional heater.",
+  "images": [
+    "https://cdn.shopify.com/s/files/1/0639/1614/6852/files/ChatGPT_Image_Aug_3_2026_at_04_35_54_PM.png?v=1785796579",
+    "https://cdn.shopify.com/s/files/1/0639/1614/6852/files/ChatGPTImageAug3_2026at04_08_46PM.png?v=1785796332",
+    "https://cdn.shopify.com/s/files/1/0639/1614/6852/files/ChatGPTImageAug3_2026at04_23_44PM.png?v=1785796331",
+    "https://cdn.shopify.com/s/files/1/0639/1614/6852/files/ChatGPTImageAug3_2026at04_08_53PM.png?v=1785796331",
+    "https://cdn.shopify.com/s/files/1/0639/1614/6852/files/ChatGPTImageAug3_2026at04_23_51PM.png?v=1785796331",
+    "https://cdn.shopify.com/s/files/1/0639/1614/6852/files/ChatGPT_Image_Aug_3_2026_at_04_46_38_PM.png?v=1785797272",
+    "https://cdn.shopify.com/s/files/1/0639/1614/6852/files/ChatGPT_Image_Aug_3_2026_at_04_51_59_PM.png?v=1785797560",
+    "https://cdn.shopify.com/s/files/1/0639/1614/6852/files/ChatGPT_Image_Aug_3_2026_at_04_55_31_PM.png?v=1785797790"
+  ],
+  "specifications": [
+    {
+      "label": "Capacity",
+      "value": "4–6 people"
+    },
+    {
+      "label": "Interior",
+      "value": "Western red cedar or thermo spruce"
+    },
+    {
+      "label": "Roof",
+      "value": "28-gauge steel"
+    },
+    {
+      "label": "Heater",
+      "value": "Homecraft Revive 9 WiFi-controlled"
+    },
+    {
+      "label": "Maximum temperature",
+      "value": "200°F"
+    },
+    {
+      "label": "Exterior finishes",
+      "value": "Tricorn Black, Iron Ore or Pearly White"
+    },
+    {
+      "label": "Delivery",
+      "value": "Fully assembled; shipping and placement quoted separately"
+    },
+    {
+      "label": "Estimated lead time",
+      "value": "8 weeks; seasonal delays possible"
+    }
+  ],
+  "reviews": {
+    "rating": null,
+    "count": null,
+    "source": "Not verified"
+  },
+  "manufacturerUrl": "https://sweatkingdom.com/products/the-outpost",
+  "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=125462&awinaffid=3167888&ued=https%3A%2F%2Fsweatkingdom.com%2Fproducts%2Fthe-outpost&platform=pl",
+  "affiliateProductUrl": "https://www.awin1.com/cread.php?awinmid=125462&awinaffid=3167888&ued=https%3A%2F%2Fsweatkingdom.com%2Fproducts%2Fthe-outpost&platform=pl"
+},
+{
+  "id": "sweat-kingdom-contrast",
+  "collection": "RESTORE",
+  "category": "SAUNAS",
+  "name": "SK Contrast Custom Sauna & Cold Plunge Combo",
+  "manufacturer": "Sweat Kingdom",
+  "price": "From $35,995",
+  "description": "A bespoke outdoor wellness installation combining a traditional sauna and cold plunge in one fully assembled structure. Customizable layouts, interior woods and heater options allow for a tailored private retreat.",
+  "images": [
+    "https://cdn.shopify.com/s/files/1/0639/1614/6852/files/1_ffee02e4-6e4c-482a-a3d7-560549668367.png?v=1779303907",
+    "https://cdn.shopify.com/s/files/1/0639/1614/6852/files/2_8954427a-a828-44e5-b8cd-c157bf420f18.png?v=1779303908",
+    "https://cdn.shopify.com/s/files/1/0639/1614/6852/files/3_815a1dea-a287-4832-98d3-9a33721761f5.png?v=1779303908",
+    "https://cdn.shopify.com/s/files/1/0639/1614/6852/files/4_c8a34991-526a-42c4-8649-1480dd924e8b.png?v=1779303907",
+    "https://cdn.shopify.com/s/files/1/0639/1614/6852/files/5_4b46f3de-1ae5-43cf-842a-d6595264b117.png?v=1779303908",
+    "https://cdn.shopify.com/s/files/1/0639/1614/6852/files/6_28941287-2eda-493b-a2ad-34332a848a09.png?v=1779303907",
+    "https://cdn.shopify.com/s/files/1/0639/1614/6852/files/12_e3f49521-ca1f-4c1f-b579-73af4b29de6e.png?v=1779305312",
+    "https://cdn.shopify.com/s/files/1/0639/1614/6852/files/11_40218d32-aa6e-409f-94e4-ced92d33a377.png?v=1779305312"
+  ],
+  "specifications": [
+    {
+      "label": "Sizes",
+      "value": "8 × 10 ft, 8 × 12 ft, 8 × 16 ft"
+    },
+    {
+      "label": "Interior options",
+      "value": "Red cedar or thermo spruce; thermo aspen described as an additional option"
+    },
+    {
+      "label": "Heater options",
+      "value": "Harvia, HUUM, Homecraft or IKI"
+    },
+    {
+      "label": "Configuration",
+      "value": "Integrated sauna and cold plunge"
+    },
+    {
+      "label": "Optional feature",
+      "value": "Indoor or outdoor shower"
+    },
+    {
+      "label": "Delivery",
+      "value": "Fully assembled; placement equipment required"
+    },
+    {
+      "label": "Lead time",
+      "value": "Built to order; contact manufacturer for estimate"
+    }
+  ],
+  "reviews": {
+    "rating": null,
+    "count": null,
+    "source": "Not verified"
+  },
+  "manufacturerUrl": "https://sweatkingdom.com/products/sk-contrast",
+  "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=125462&awinaffid=3167888&ued=https%3A%2F%2Fsweatkingdom.com%2Fproducts%2Fsk-contrast&platform=pl",
+  "affiliateProductUrl": "https://www.awin1.com/cread.php?awinmid=125462&awinaffid=3167888&ued=https%3A%2F%2Fsweatkingdom.com%2Fproducts%2Fsk-contrast&platform=pl"
+},
+
 ]
 
 // ==========================================
