@@ -852,7 +852,272 @@ export const products: Product[] = [
   "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=125462&awinaffid=3167888&ued=https%3A%2F%2Fsweatkingdom.com%2Fproducts%2Fsk-contrast&platform=pl",
   "affiliateProductUrl": "https://www.awin1.com/cread.php?awinmid=125462&awinaffid=3167888&ued=https%3A%2F%2Fsweatkingdom.com%2Fproducts%2Fsk-contrast&platform=pl"
 },
-
+// SWEATY YETI — draft; verify image rights before publishing.
+// Affiliate homepage link supplied in approval; product deep links unverified.
+{
+  "id": "sweaty-yeti-sauna",
+  "collection": "RESTORE",
+  "category": "SAUNAS",
+  "name": "Sauna",
+  "manufacturer": "Sweaty Yeti Sauna",
+  "price": "From $29,700",
+  "description": "A compact sauna and cold plunge combination listed for four to six people.",
+  "images": [
+    "https://sweatyyetisauna.com/wp-content/uploads/2025/06/540-sauna.jpg"
+  ],
+  "specifications": [
+    {
+      "label": "Sauna capacity",
+      "value": "4–6 people"
+    },
+    {
+      "label": "Listed dimensions (L × W × H)",
+      "value": "108 × 96 × 144 in"
+    },
+    {
+      "label": "Electrical connection",
+      "value": "60 amp"
+    }
+  ],
+  "reviews": {
+    "rating": null,
+    "count": 0,
+    "source": "Manufacturer product catalog"
+  },
+  "manufacturerUrl": "https://sweatyyetisauna.com/product/sauna/",
+  "affiliateUrl": "https://sweatyyetisauna.com/?sld=225",
+  "discountCode": "formaprivatewellness5"
+},
+{
+  "id": "sweaty-yeti-sauna-plus",
+  "collection": "RESTORE",
+  "category": "SAUNAS",
+  "name": "Sauna Plus",
+  "manufacturer": "Sweaty Yeti Sauna",
+  "price": "From $46,400",
+  "description": "A four- to six-person sauna with a dedicated changing room.",
+  "images": [
+    "https://sweatyyetisauna.com/wp-content/uploads/2026/09/Untitled-design-26.png"
+  ],
+  "specifications": [
+    {
+      "label": "Sauna capacity",
+      "value": "4–6 people"
+    },
+    {
+      "label": "Listed dimensions (L × W × H)",
+      "value": "204 × 96 × 144 in"
+    },
+    {
+      "label": "Electrical connection",
+      "value": "60 amp"
+    }
+  ],
+  "reviews": {
+    "rating": null,
+    "count": 0,
+    "source": "Manufacturer product catalog"
+  },
+  "manufacturerUrl": "https://sweatyyetisauna.com/product/sauna-plus/",
+  "affiliateUrl": "https://sweatyyetisauna.com/?sld=225",
+  "discountCode": "formaprivatewellness5"
+},
+{
+  "id": "sweaty-yeti-sauna-max",
+  "collection": "RESTORE",
+  "category": "SAUNAS",
+  "name": "Sauna Max",
+  "manufacturer": "Sweaty Yeti Sauna",
+  "price": "From $46,900",
+  "description": "A larger sauna designed to accommodate eight to twelve people.",
+  "images": [
+    "https://sweatyyetisauna.com/wp-content/uploads/2025/06/540-sauna-plus.jpg"
+  ],
+  "specifications": [
+    {
+      "label": "Sauna capacity",
+      "value": "8–12 people"
+    },
+    {
+      "label": "Listed dimensions (L × W × H)",
+      "value": "204 × 96 × 132 in"
+    },
+    {
+      "label": "Electrical connection",
+      "value": "75 amp"
+    }
+  ],
+  "reviews": {
+    "rating": null,
+    "count": 0,
+    "source": "Manufacturer product catalog"
+  },
+  "manufacturerUrl": "https://sweatyyetisauna.com/product/sauna-max/",
+  "affiliateUrl": "https://sweatyyetisauna.com/?sld=225",
+  "discountCode": "formaprivatewellness5"
+},
+{
+  "id": "sweaty-yeti-sauna-fit",
+  "collection": "RESTORE",
+  "category": "SAUNAS",
+  "name": "Sauna Fit",
+  "manufacturer": "Sweaty Yeti Sauna",
+  "price": "From $47,200",
+  "description": "A four- to six-person sauna paired with a workout room.",
+  "images": [
+    "https://sweatyyetisauna.com/wp-content/uploads/2025/06/540-sauna-fit.jpg"
+  ],
+  "specifications": [
+    {
+      "label": "Sauna capacity",
+      "value": "4–6 people"
+    },
+    {
+      "label": "Listed dimensions (L × W × H)",
+      "value": "204 × 96 × 144 in"
+    },
+    {
+      "label": "Electrical connection",
+      "value": "50 amp"
+    }
+  ],
+  "reviews": {
+    "rating": null,
+    "count": 0,
+    "source": "Manufacturer product catalog"
+  },
+  "manufacturerUrl": "https://sweatyyetisauna.com/product/sauna-fit/",
+  "affiliateUrl": "https://sweatyyetisauna.com/?sld=225",
+  "discountCode": "formaprivatewellness5"
+},
+{
+  "id": "sweaty-yeti-sauna-plunge",
+  "collection": "RESTORE",
+  "category": "SAUNAS",
+  "name": "Sauna Plunge",
+  "manufacturer": "Sweaty Yeti Sauna",
+  "price": "From $51,700",
+  "description": "A four- to six-person sauna paired with a cold plunge.",
+  "images": [
+    "https://sweatyyetisauna.com/wp-content/uploads/2025/06/540-sauna-plunge.jpg"
+  ],
+  "specifications": [
+    {
+      "label": "Sauna capacity",
+      "value": "4–6 people"
+    },
+    {
+      "label": "Listed dimensions (L × W × H)",
+      "value": "204 × 96 × 144 in"
+    },
+    {
+      "label": "Electrical connection",
+      "value": "60 amp"
+    }
+  ],
+  "reviews": {
+    "rating": null,
+    "count": 0,
+    "source": "Manufacturer product catalog"
+  },
+  "manufacturerUrl": "https://sweatyyetisauna.com/product/sauna-plunge/",
+  "affiliateUrl": "https://sweatyyetisauna.com/?sld=225",
+  "discountCode": "formaprivatewellness5"
+},
+{
+  "id": "sweaty-yeti-sauna-plus-barrel",
+  "collection": "RESTORE",
+  "category": "SAUNAS",
+  "name": "Sauna Plus Barrel Plunge",
+  "manufacturer": "Sweaty Yeti Sauna",
+  "price": "From $55,200",
+  "description": "A four- to six-person sauna paired with a barrel plunge.",
+  "images": [
+    "https://sweatyyetisauna.com/wp-content/uploads/2026/04/Sauna-Plus-Barrel.png"
+  ],
+  "specifications": [
+    {
+      "label": "Sauna capacity",
+      "value": "4–6 people"
+    },
+    {
+      "label": "Listed dimensions (L × W × H)",
+      "value": "204 × 96 × 144 in"
+    },
+    {
+      "label": "Electrical connection",
+      "value": "60 amp"
+    }
+  ],
+  "reviews": {
+    "rating": null,
+    "count": 0,
+    "source": "Manufacturer product catalog"
+  },
+  "manufacturerUrl": "https://sweatyyetisauna.com/product/sauna-plus-barrel/",
+  "affiliateUrl": "https://sweatyyetisauna.com/?sld=225",
+  "discountCode": "formaprivatewellness5"
+},
+{
+  "id": "sweaty-yeti-fit-studio",
+  "collection": "MOVE",
+  "category": "WELLNESS STUDIOS",
+  "name": "Fit Studio",
+  "manufacturer": "Sweaty Yeti Sauna",
+  "price": "From $32,300",
+  "description": "A dedicated larger workout room for a private movement space.",
+  "images": [
+    "https://sweatyyetisauna.com/wp-content/uploads/2025/06/540-fit-plus.jpg"
+  ],
+  "specifications": [
+    {
+      "label": "Listed dimensions (L × W × H)",
+      "value": "204 × 96 × 144 in"
+    },
+    {
+      "label": "Electrical connection",
+      "value": "20 amp"
+    }
+  ],
+  "reviews": {
+    "rating": null,
+    "count": 0,
+    "source": "Manufacturer product catalog"
+  },
+  "manufacturerUrl": "https://sweatyyetisauna.com/product/fit-studio/",
+  "affiliateUrl": "https://sweatyyetisauna.com/?sld=225",
+  "discountCode": "formaprivatewellness5"
+},
+{
+  "id": "sweaty-yeti-plunge-max",
+  "collection": "REFRESH",
+  "category": "COLD PLUNGES",
+  "name": "Plunge Max",
+  "manufacturer": "Sweaty Yeti Sauna",
+  "price": "From $44,400",
+  "description": "An open cold plunge room designed as a dedicated immersion space.",
+  "images": [
+    "https://sweatyyetisauna.com/wp-content/uploads/2025/06/540-plunge-plus.jpg"
+  ],
+  "specifications": [
+    {
+      "label": "Listed dimensions (L × W × H)",
+      "value": "204 × 96 × 144 in"
+    },
+    {
+      "label": "Electrical connection",
+      "value": "60 amp"
+    }
+  ],
+  "reviews": {
+    "rating": null,
+    "count": 0,
+    "source": "Manufacturer product catalog"
+  },
+  "manufacturerUrl": "https://sweatyyetisauna.com/product/plunge-max/",
+  "affiliateUrl": "https://sweatyyetisauna.com/?sld=225",
+  "discountCode": "formaprivatewellness5"
+},
 ]
 
 // ==========================================

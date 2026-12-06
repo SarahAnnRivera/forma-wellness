@@ -140,12 +140,13 @@ const collectionProducts = getProductsByCollection(collection)
 
       <div className="showroom-product-info">
         <h3>{product.name}</h3>
-        <span className="showroom-rating">
-          {product.reviews.rating !== null &&
-          product.reviews.count !== null
-            ? `★ ${product.reviews.rating.toFixed(1)} · ${product.reviews.count} reviews`
-            : 'Rating pending verification'}
-        </span>
+       {product.reviews.rating !== null &&
+  product.reviews.count !== null &&
+  product.reviews.count > 0 && (
+    <span className="showroom-rating">
+      ★ {product.reviews.rating.toFixed(1)} · {product.reviews.count} reviews
+    </span>
+)}
       </div>
     </Link>
   ))}
