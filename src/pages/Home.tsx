@@ -48,9 +48,10 @@ function Home() {
         <span className="header-descriptor">PRIVATE WELLNESS</span>
 
         <nav className="main-nav" aria-label="Main navigation">
-          <a href="#collections">Collections</a>
-          <a href="#philosophy">Our Philosophy</a>
-        </nav>
+  <a href="#collections">Collections</a>
+  <a href="#philosophy">Our Philosophy</a>
+  <a href="/blog">Planning & Research</a>
+</nav>
       </header>
 
       <main>

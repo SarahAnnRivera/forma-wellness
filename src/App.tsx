@@ -5,6 +5,8 @@ import Showroom from './pages/Showroom'
 import Footer from './components/Footer'
 import ProductDetail from './pages/ProductDetail'
 import PolicyPage from './pages/PolicyPage'
+import Blog from './pages/Blog'
+import BlogPost from './pages/BlogPost'
 
 function App() {
   return (
@@ -43,7 +45,8 @@ function App() {
   path="/affiliate-disclosure"
   element={<PolicyPage policy="affiliate" />}
 />
-
+<Route path="/blog" element={<Blog />} />
+<Route path="/blog/:slug" element={<BlogPost />} />
     </Routes>
      <Footer />
      </>
